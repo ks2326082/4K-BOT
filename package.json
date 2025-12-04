@@ -1,0 +1,14 @@
+{
+  "name": "bot-4k",
+  "version": "1.0.0",
+  "description": "Bot 4K súper pro",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
